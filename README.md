@@ -10,4 +10,4 @@ This repository contains the lab experiments and practical assignments completed
 2. `form.html`
 
 **Output:**
-![Task 1 Output](./Task1Screenshot.png)
+
