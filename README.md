@@ -9,6 +9,10 @@ This repository contains the lab experiments and practical assignments completed
 1. `index.html`
 2. `form.html`
 
+### Experiment 2:
+1.'login.html'
+2.'Create an account'
+
 **Output:**
 Screenshots
 
